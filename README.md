@@ -1,8 +1,11 @@
 # GHAS Dependabot Demo
 
-This repository contains a scan-only Python dependency fixture. Its dependencies
-are pinned to patched releases to remediate the previously reported
-Dependabot alerts. Do not install the fixture or use it in an application.
+This repository contains intentionally vulnerable, scan-only Python dependency
+pins to demonstrate real Dependabot alerts. Do not install these packages or
+use the fixture in an application.
 
-Dependabot alerts and security updates are enabled for this public demo
-repository. Review current findings under **Security → Dependabot alerts**.
+The fixture uses `requests==2.19.1` and `PyYAML==5.3.1`, which are affected by
+[GHSA-x84v-xcm2-53pg](https://github.com/advisories/GHSA-x84v-xcm2-53pg) and
+[GHSA-8q59-q68h-6hv4](https://github.com/advisories/GHSA-8q59-q68h-6hv4),
+respectively. Dependabot alerts and security updates are enabled for this
+public demo repository. Review findings under **Security → Dependabot alerts**.
